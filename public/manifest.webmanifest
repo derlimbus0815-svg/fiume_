@@ -1,0 +1,78 @@
+{
+  "name": "Fiume Magazin",
+  "short_name": "Fiume",
+  "description": "Literarisches Magazin – Gedanken, die fließen.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": ["window-controls-overlay", "standalone", "minimal-ui"],
+  "orientation": "portrait-primary",
+  "theme_color": "#1a1a1a",
+  "background_color": "#1a1a1a",
+  "lang": "de",
+  "dir": "ltr",
+  "categories": ["news", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icons/icon-72.png",
+      "sizes": "72x72",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-96.png",
+      "sizes": "96x96",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-128.png",
+      "sizes": "128x128",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Startseite",
+      "url": "/",
+      "description": "Zur Startseite"
+    },
+    {
+      "name": "Suche",
+      "url": "/suche",
+      "description": "Artikel suchen"
+    },
+    {
+      "name": "Gespeichert",
+      "url": "/bookmarks",
+      "description": "Gespeicherte Artikel"
+    }
+  ],
+  "screenshots": [
+    {
+      "src": "/icons/screenshot-mobile.png",
+      "sizes": "390x844",
+      "type": "image/png",
+      "form_factor": "narrow",
+      "label": "Fiume Magazin auf dem Smartphone"
+    }
+  ],
+  "prefer_related_applications": false,
+  "related_applications": [
+    {
+      "platform": "play",
+      "url": "https://play.google.com/store/apps/details?id=com.fiume.magazin",
+      "id": "com.fiume.magazin"
+    }
+  ]
+}

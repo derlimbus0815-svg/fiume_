@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="100" fill="#1a1a1a"/>
+  <!-- Gold wave decoration -->
+  <path d="M80 280 Q150 240 220 280 Q290 320 360 280 Q430 240 460 260" stroke="#d4af37" stroke-width="3" fill="none" opacity="0.4"/>
+  <path d="M80 300 Q150 260 220 300 Q290 340 360 300 Q430 260 460 280" stroke="#d4af37" stroke-width="2" fill="none" opacity="0.25"/>
+  <!-- F lettermark -->
+  <text x="256" y="310"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="260"
+        font-style="italic"
+        font-weight="300"
+        fill="#d4af37">F</text>
+  <!-- Magazine name -->
+  <text x="256" y="420"
+        text-anchor="middle"
+        font-family="Georgia, serif"
+        font-size="36"
+        letter-spacing="12"
+        fill="#d4af37"
+        opacity="0.7">FIUME</text>
+</svg>
